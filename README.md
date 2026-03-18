@@ -32,7 +32,7 @@ The system prevents duplicate reward issuance and stores all campaign state in a
 
 ## 🖼 Demo
 
-![Telegram Promo Bot Flow](https://hel-3d.github.io/hel-3d/projects/images/6.png)
+![Telegram Promo Bot Flow](https://raw.githubusercontent.com/hel-3d/hel-3d/master/projects/images/6.jpg)
 
 Example of the bot interaction:
 - invalid photo rejection (AI verification)
