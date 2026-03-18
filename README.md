@@ -65,20 +65,27 @@ Detailed breakdown of the project, architecture, and implementation:
 
 ## 🏗 Architecture
 
+```text
 ostin_qr_bot/
 ├── app/
-│ ├── bot.py # main bot logic
-│ ├── config.py # environment config loader
-│ ├── db.py # database layer
-│ ├── gpt_verify.py # AI image verification
-│ ├── keyboards.py # Telegram UI
-│ └── promo.py # promo code logic
+│   ├── bot.py            # main bot logic
+│   ├── config.py         # environment config loader
+│   ├── db.py             # database layer
+│   ├── gpt_verify.py     # AI image verification
+│   ├── keyboards.py      # Telegram UI
+│   └── promo.py          # promo code logic
 ├── data/
-│ ├── codes_*.txt # promo code pools
-│ └── templates/ # reward images
+│   ├── codes_10.txt      # promo codes (10%)
+│   ├── codes_15.txt      # promo codes (15%)
+│   ├── codes_20.txt      # promo codes (20%)
+│   └── templates/
+│       ├── gift_10.png   # reward image
+│       ├── gift_15.png
+│       └── gift_20.png
 ├── .env.example
 ├── requirements.txt
 └── README.md
+```
 
 ---
 
